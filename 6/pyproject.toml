@@ -1,0 +1,16 @@
+[project]
+name = "lm-archi"
+version = "0.1.0"
+description = "Language model architecture exploring diverse attention mechanisms"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "datasets>=4.4.1",
+    "matplotlib>=3.10.7",
+    "notebook>=7.4.7",
+    "numpy>=2.3.4",
+    "seaborn>=0.13.2",
+    "tokenizers>=0.22.1",
+    "torch>=2.9.0",
+    "transformers>=4.57.1",
+]

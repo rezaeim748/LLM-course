@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<defs>
+  <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker>
+  <marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a90e2"/></marker>
+  <marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9534f"/></marker>
+</defs>
+<rect width="1200" height="700" fill="#ffffff"/>
+<text x="600.0" y="45" font-size="28" font-weight="bold" fill="#333333" text-anchor="middle" font-style="normal" >One forward pass: many predictions vs. one</text>
+<line x1="610" y1="80" x2="610" y2="680" stroke="#cccccc" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="40" y="75" width="540" height="52" rx="5" fill="#6aaf5c" stroke="#6aaf5c" stroke-width="2"/><text x="310.0" y="108.35" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="middle" font-style="normal" >TRAINING (teacher forcing)</text>
+<text x="310" y="165" font-size="16" font-weight="bold" fill="#333333" text-anchor="middle" font-style="normal" >Input: the real text, all tokens at once</text>
+<rect x="48.0" y="180" width="92" height="56" rx="5" fill="#e6f1fb" stroke="#4a90e2" stroke-width="2"/><text x="94.0" y="214.65" font-size="19" font-weight="normal" fill="#333333" text-anchor="middle" font-style="normal" >Once</text>
+<line x1="94.0" y1="236" x2="94.0" y2="276" stroke="#666666" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="156.0" y="180" width="92" height="56" rx="5" fill="#e6f1fb" stroke="#4a90e2" stroke-width="2"/><text x="202.0" y="214.65" font-size="19" font-weight="normal" fill="#333333" text-anchor="middle" font-style="normal" >upon</text>
+<line x1="202.0" y1="236" x2="202.0" y2="276" stroke="#666666" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="264.0" y="180" width="92" height="56" rx="5" fill="#e6f1fb" stroke="#4a90e2" stroke-width="2"/><text x="310.0" y="214.65" font-size="19" font-weight="normal" fill="#333333" text-anchor="middle" font-style="normal" >a</text>
+<line x1="310.0" y1="236" x2="310.0" y2="276" stroke="#666666" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="372.0" y="180" width="92" height="56" rx="5" fill="#e6f1fb" stroke="#4a90e2" stroke-width="2"/><text x="418.0" y="214.65" font-size="19" font-weight="normal" fill="#333333" text-anchor="middle" font-style="normal" >time</text>
+<line x1="418.0" y1="236" x2="418.0" y2="276" stroke="#666666" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="480.0" y="180" width="92" height="56" rx="5" fill="#e6f1fb" stroke="#4a90e2" stroke-width="2"/><text x="526.0" y="214.65" font-size="19" font-weight="normal" fill="#333333" text-anchor="middle" font-style="normal" >there</text>
+<line x1="526.0" y1="236" x2="526.0" y2="276" stroke="#666666" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="48" y="278" width="524" height="72" rx="5" fill="#fdf5e4" stroke="#f0a03c" stroke-width="2.5"/>
+<text x="310" y="309" font-size="19" font-weight="bold" fill="#333333" text-anchor="middle" font-style="normal" >Decoder model (causal mask)</text>
+<text x="310" y="333" font-size="14" font-weight="normal" fill="#555" text-anchor="middle" font-style="normal" >ONE forward pass over the whole sequence</text>
+<line x1="94.0" y1="350" x2="94.0" y2="388" stroke="#666666" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="202.0" y1="350" x2="202.0" y2="388" stroke="#666666" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="310.0" y1="350" x2="310.0" y2="388" stroke="#666666" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="418.0" y1="350" x2="418.0" y2="388" stroke="#666666" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="526.0" y1="350" x2="526.0" y2="388" stroke="#666666" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="310" y="408" font-size="16" font-weight="bold" fill="#333333" text-anchor="middle" font-style="normal" >Predictions: the next token at EVERY position</text>
+<rect x="48.0" y="422" width="92" height="56" rx="5" fill="#d5e8d4" stroke="#6aaf5c" stroke-width="2"/><text x="94.0" y="456.65" font-size="19" font-weight="normal" fill="#333333" text-anchor="middle" font-style="normal" >upon</text>
+<text x="94.0" y="503" font-size="17" font-weight="bold" fill="#d9534f" text-anchor="middle" font-style="italic" >ℓ1</text>
+<rect x="156.0" y="422" width="92" height="56" rx="5" fill="#d5e8d4" stroke="#6aaf5c" stroke-width="2"/><text x="202.0" y="456.65" font-size="19" font-weight="normal" fill="#333333" text-anchor="middle" font-style="normal" >a</text>
+<text x="202.0" y="503" font-size="17" font-weight="bold" fill="#d9534f" text-anchor="middle" font-style="italic" >ℓ2</text>
+<rect x="264.0" y="422" width="92" height="56" rx="5" fill="#d5e8d4" stroke="#6aaf5c" stroke-width="2"/><text x="310.0" y="456.65" font-size="19" font-weight="normal" fill="#333333" text-anchor="middle" font-style="normal" >time</text>
+<text x="310.0" y="503" font-size="17" font-weight="bold" fill="#d9534f" text-anchor="middle" font-style="italic" >ℓ3</text>
+<rect x="372.0" y="422" width="92" height="56" rx="5" fill="#d5e8d4" stroke="#6aaf5c" stroke-width="2"/><text x="418.0" y="456.65" font-size="19" font-weight="normal" fill="#333333" text-anchor="middle" font-style="normal" >there</text>
+<text x="418.0" y="503" font-size="17" font-weight="bold" fill="#d9534f" text-anchor="middle" font-style="italic" >ℓ4</text>
+<rect x="480.0" y="422" width="92" height="56" rx="5" fill="#d5e8d4" stroke="#6aaf5c" stroke-width="2"/><text x="526.0" y="456.65" font-size="19" font-weight="normal" fill="#333333" text-anchor="middle" font-style="normal" >was</text>
+<text x="526.0" y="503" font-size="17" font-weight="bold" fill="#d9534f" text-anchor="middle" font-style="italic" >ℓ5</text>
+<path d="M 94.0 515 V 525 H 526.0 V 515 M 310 525 V 537" fill="none" stroke="#d9534f" stroke-width="2"/>
+<text x="310" y="562" font-size="16" font-weight="bold" fill="#d9534f" text-anchor="middle" font-style="normal" >loss = average(ℓ1 … ℓ5)  →  ONE backward pass</text>
+<text x="310" y="650" font-size="15" font-weight="normal" fill="#555" text-anchor="middle" font-style="italic" >✓ Fast: 5 predictions, 5 loss terms, 1 forward pass</text>
+<rect x="640" y="75" width="530" height="52" rx="5" fill="#4a90e2" stroke="#4a90e2" stroke-width="2"/><text x="905.0" y="108.35" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="middle" font-style="normal" >INFERENCE (autoregressive)</text>
+<text x="700" y="171" font-size="16" font-weight="bold" fill="#333333" text-anchor="start" font-style="normal" >Step 1: prompt “Once upon a”</text>
+<rect x="700.0" y="185" width="80" height="42" rx="5" fill="#e6f1fb" stroke="#4a90e2" stroke-width="2"/><text x="740.0" y="211.6" font-size="16" font-weight="normal" fill="#333333" text-anchor="middle" font-style="normal" >Once</text>
+<line x1="740.0" y1="227" x2="740.0" y2="247" stroke="#666666" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="790.0" y="185" width="80" height="42" rx="5" fill="#e6f1fb" stroke="#4a90e2" stroke-width="2"/><text x="830.0" y="211.6" font-size="16" font-weight="normal" fill="#333333" text-anchor="middle" font-style="normal" >upon</text>
+<line x1="830.0" y1="227" x2="830.0" y2="247" stroke="#666666" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="880.0" y="185" width="80" height="42" rx="5" fill="#e6f1fb" stroke="#4a90e2" stroke-width="2"/><text x="920.0" y="211.6" font-size="16" font-weight="normal" fill="#333333" text-anchor="middle" font-style="normal" >a</text>
+<line x1="920.0" y1="227" x2="920.0" y2="247" stroke="#666666" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="700" y="249" width="260" height="38" rx="5" fill="#fdf5e4" stroke="#f0a03c" stroke-width="2"/><text x="830.0" y="273.25" font-size="15" font-weight="bold" fill="#333333" text-anchor="middle" font-style="normal" >Model</text>
+<line x1="740.0" y1="287" x2="740.0" y2="307" stroke="#666666" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="700.0" y="309" width="80" height="42" rx="5" fill="#f4f4f4" stroke="#b5b5b5" stroke-width="2" stroke-dasharray="6 4"/><text x="740.0" y="334.55" font-size="13" font-weight="normal" fill="#999" text-anchor="middle" font-style="italic" >unused</text>
+<line x1="830.0" y1="287" x2="830.0" y2="307" stroke="#666666" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="790.0" y="309" width="80" height="42" rx="5" fill="#f4f4f4" stroke="#b5b5b5" stroke-width="2" stroke-dasharray="6 4"/><text x="830.0" y="334.55" font-size="13" font-weight="normal" fill="#999" text-anchor="middle" font-style="italic" >unused</text>
+<line x1="920.0" y1="287" x2="920.0" y2="307" stroke="#666666" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="880.0" y="309" width="80" height="42" rx="5" fill="#d5e8d4" stroke="#6aaf5c" stroke-width="2"/><text x="920.0" y="335.6" font-size="16" font-weight="bold" fill="#333333" text-anchor="middle" font-style="normal" >time</text>
+<path d="M 960.0 330 C 1020.0 330, 1010.0 360, 1010.0 419" fill="none" stroke="#4a90e2" stroke-width="2.5" marker-end="url(#ahb)" stroke-dasharray="6 4"/>
+<text x="1062.0" y="362" font-size="14" font-weight="bold" fill="#4a90e2" text-anchor="start" font-style="normal" >append</text>
+<text x="700" y="408" font-size="16" font-weight="bold" fill="#333333" text-anchor="start" font-style="normal" >Step 2: feed the prediction back in</text>
+<rect x="700.0" y="422" width="80" height="42" rx="5" fill="#e6f1fb" stroke="#4a90e2" stroke-width="2"/><text x="740.0" y="448.6" font-size="16" font-weight="normal" fill="#333333" text-anchor="middle" font-style="normal" >Once</text>
+<line x1="740.0" y1="464" x2="740.0" y2="484" stroke="#666666" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="790.0" y="422" width="80" height="42" rx="5" fill="#e6f1fb" stroke="#4a90e2" stroke-width="2"/><text x="830.0" y="448.6" font-size="16" font-weight="normal" fill="#333333" text-anchor="middle" font-style="normal" >upon</text>
+<line x1="830.0" y1="464" x2="830.0" y2="484" stroke="#666666" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="880.0" y="422" width="80" height="42" rx="5" fill="#e6f1fb" stroke="#4a90e2" stroke-width="2"/><text x="920.0" y="448.6" font-size="16" font-weight="normal" fill="#333333" text-anchor="middle" font-style="normal" >a</text>
+<line x1="920.0" y1="464" x2="920.0" y2="484" stroke="#666666" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="970.0" y="422" width="80" height="42" rx="5" fill="#e6f1fb" stroke="#4a90e2" stroke-width="2"/><text x="1010.0" y="448.6" font-size="16" font-weight="normal" fill="#333333" text-anchor="middle" font-style="normal" >time</text>
+<line x1="1010.0" y1="464" x2="1010.0" y2="484" stroke="#666666" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="700" y="486" width="350" height="38" rx="5" fill="#fdf5e4" stroke="#f0a03c" stroke-width="2"/><text x="875.0" y="510.25" font-size="15" font-weight="bold" fill="#333333" text-anchor="middle" font-style="normal" >Model</text>
+<line x1="740.0" y1="524" x2="740.0" y2="544" stroke="#666666" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="700.0" y="546" width="80" height="42" rx="5" fill="#f4f4f4" stroke="#b5b5b5" stroke-width="2" stroke-dasharray="6 4"/><text x="740.0" y="571.55" font-size="13" font-weight="normal" fill="#999" text-anchor="middle" font-style="italic" >unused</text>
+<line x1="830.0" y1="524" x2="830.0" y2="544" stroke="#666666" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="790.0" y="546" width="80" height="42" rx="5" fill="#f4f4f4" stroke="#b5b5b5" stroke-width="2" stroke-dasharray="6 4"/><text x="830.0" y="571.55" font-size="13" font-weight="normal" fill="#999" text-anchor="middle" font-style="italic" >unused</text>
+<line x1="920.0" y1="524" x2="920.0" y2="544" stroke="#666666" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="880.0" y="546" width="80" height="42" rx="5" fill="#f4f4f4" stroke="#b5b5b5" stroke-width="2" stroke-dasharray="6 4"/><text x="920.0" y="571.55" font-size="13" font-weight="normal" fill="#999" text-anchor="middle" font-style="italic" >unused</text>
+<line x1="1010.0" y1="524" x2="1010.0" y2="544" stroke="#666666" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="970.0" y="546" width="80" height="42" rx="5" fill="#d5e8d4" stroke="#6aaf5c" stroke-width="2"/><text x="1010.0" y="572.6" font-size="16" font-weight="bold" fill="#333333" text-anchor="middle" font-style="normal" >there</text>
+<text x="1120" y="600" font-size="26" font-weight="bold" fill="#666666" text-anchor="middle" font-style="normal" >…</text>
+<text x="905" y="650" font-size="15" font-weight="normal" fill="#555" text-anchor="middle" font-style="italic" >⚠ Slow: one forward pass per new token; only the last output is used</text>
+</svg>
